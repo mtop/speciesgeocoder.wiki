@@ -12,3 +12,5 @@ How to run a stochastic mapping analysis using SpeciesGeoCoder.
 
 ### [Input formats](https://github.com/mtop/speciesgeocoder/wiki/Input-formats)
 This page describes the different input formats accepted/required by SpeciesGeoCoder.
+
+### [Installing on Windows](https://github.com/mtop/speciesgeocoder/wiki/Installing-on-Windows)
