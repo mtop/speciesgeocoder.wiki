@@ -27,11 +27,11 @@ You may also like to install the following packages (optional and not required b
 *    Devel/git
 *    Net/openssh
 
-
 5. Click "next" twice and sit back while the packages are downloaded and installed on your computer.
 6. Click the Cygwin desktop icon and type in the command from the "INSTALL" file distributed with SpeciesGeoCoder.
 
 **Moving files to and from Cygwin**
+
 In addition to installing Cygwin, you may also want to create a
 symbolic link to your Cygwin home directory on e.g. your Desktop, where
 you can place the files needed for your analysis.
