@@ -7,3 +7,5 @@ This page describes the example data distributed with SpeciesGeoCoder.
 
 ### [Stochastic mapping](https://github.com/mtop/speciesgeocoder/wiki/Stochastic-Mapping)
 How to run a stochastic mapping analysis using SpeciesGeoCoder.
+
+### [QGIS Tutorial](https://github.com/mtop/speciesgeocoder/wiki/QGIS-Tutorial)
