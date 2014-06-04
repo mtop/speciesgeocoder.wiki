@@ -10,7 +10,7 @@ the installation process of a Cygwin system on Windows XP/Vista/7/.
 1. Go to www.cygwin.com and download the binary "setup-x86.exe" (for 32-bit systems) or "setup-x86_64.exe" (for 64 bit systems).
 2. Run the downloaded setup program and accept all defaults until the "Choose A Download Site" page appears. Choose a server close to your location and click "next".
 3. Ignore the installation alert If this is the first time you install Cygwin on your computer.
-4. When the page "Select packages to install" appears, select the following programs (dependencis):
+4. When the page "Select packages to install" appears, select the following programs (dependencies):
 
 *     Archive/unzip
 *     Devel/gcc-core
