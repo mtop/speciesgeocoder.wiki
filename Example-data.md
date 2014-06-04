@@ -1,0 +1,1 @@
+This page describes the example data distributed with SpeciesGeoCoder.
