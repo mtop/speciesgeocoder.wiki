@@ -26,6 +26,7 @@ You may also like to install the following packages (optional and not required b
 * X11/xinit
 * Devel/git
 * Net/openssh
+
 5. Click "next" twice and sit back while the packages are downloaded and installed on your computer.
 6. Click the Cygwin desktop icon and type in the command from the "INSTALL" file distributed with SpeciesGeoCoder.
 
