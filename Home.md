@@ -9,3 +9,6 @@ This page describes the example data distributed with SpeciesGeoCoder.
 How to run a stochastic mapping analysis using SpeciesGeoCoder.
 
 ### [QGIS Tutorial](https://github.com/mtop/speciesgeocoder/wiki/QGIS-Tutorial)
+
+### [Input formats](https://github.com/mtop/speciesgeocoder/wiki/Input-formats)
+This page describes the different input formats accepted/required by SpeciesGeoCoder.
