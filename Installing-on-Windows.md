@@ -22,10 +22,10 @@ the installation process of a Cygwin system on Windows XP/Vista/7/.
 
 You may also like to install the following packages (optional and not required by SpeciesGeoCoder):
 
-* Editors/vim
-* X11/xinit
-* Devel/git
-*Net/openssh
+*     Editors/vim
+*     X11/xinit
+*     Devel/git
+*     Net/openssh
 
 
 5. Click "next" twice and sit back while the packages are downloaded and installed on your computer.
