@@ -7,28 +7,28 @@ package provides these programs and an easy way of installing a
 GNU/Linux-like environment on a Widows computer. This HOWTO describes
 the installation process of a Cygwin system on Windows XP/Vista/7/.
 
-1. Go to www.cygwin.com and download the binary "setup-x86.exe" (for 32-bit systems) or "setup-x86_64.exe" (for 64 bit systems).
-2. Run the downloaded setup program and accept all defaults until the "Choose A Download Site" page appears. Choose a server close to your location and click "next".
-3. Ignore the installation alert If this is the first time you install Cygwin on your computer.
-4. When the page "Select packages to install" appears, select the following programs (dependencies):
+* Go to www.cygwin.com and download the binary "setup-x86.exe" (for 32-bit systems) or "setup-x86_64.exe" (for 64 bit systems).
+* Run the downloaded setup program and accept all defaults until the "Choose A Download Site" page appears. Choose a server close to your location and click "next".
+* Ignore the installation alert If this is the first time you install Cygwin on your computer.
+* When the page "Select packages to install" appears, select the following programs (dependencies):
 
-*     Archive/unzip
-*     Devel/gcc-core
-*     Devel/gcc-g++
-*     Devel/make
-*     Interpreters/python
-*     Web/wget
-*     Science/R
+Archive/unzip
+Devel/gcc-core
+Devel/gcc-g++
+Devel/make
+Interpreters/python
+Web/wget
+Science/R
 
 You may also like to install the following packages (optional and not required by SpeciesGeoCoder):
 
-*    Editors/vim
-*    X11/xinit
-*    Devel/git
-*    Net/openssh
+Editors/vim
+X11/xinit
+Devel/git
+Net/openssh
 
-5. Click "next" twice and sit back while the packages are downloaded and installed on your computer.
-6. Click the Cygwin desktop icon and type in the command from the "INSTALL" file distributed with SpeciesGeoCoder.
+* Click "next" twice and sit back while the packages are downloaded and installed on your computer.
+* Click the Cygwin desktop icon and type in the command from the "INSTALL" file distributed with SpeciesGeoCoder.
 
 **Moving files to and from Cygwin**
 
@@ -36,9 +36,9 @@ In addition to installing Cygwin, you may also want to create a
 symbolic link to your Cygwin home directory on e.g. your Desktop, where
 you can place the files needed for your analysis.
 
-1. Right click on the Desktop and select "new/Shortcut"
-2. Click "Browse" and use the file manager to find you Cygwin home directory (e.g. C:\cygwin\home\USER, where "USER" is your Cygwin username).
-3. Click "next" and give your link a name (e.g. "Cygwin_Home"), then click "Finish".
+* Right click on the Desktop and select "new/Shortcut"
+* Click "Browse" and use the file manager to find you Cygwin home directory (e.g. C:\cygwin\home\USER, where "USER" is your Cygwin username).
+* Click "next" and give your link a name (e.g. "Cygwin_Home"), then click "Finish".
 
 You can now drag and drop the files you need for your analysis to the
 newly created shortcut, as well as easily retreving the results after
