@@ -6,7 +6,7 @@ The main idea is to optimize the rates of a transition matrix (Q), that is treat
 
 
 
-
+_______________________________________________________________
 Bollback, J. P. (2006) Stochastic character mapping of discrete traits on phylogenies. BMC Bioinformatics, 7, 88.
 
 Fernández-Mendoza, F. & Printzen, C. (2013) Pleistocene expansion of the bipolar lichen Cetraria aculeatainto the Southern hemisphere. Molecular Ecology, 22, 1961-1983.
