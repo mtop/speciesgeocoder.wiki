@@ -5,8 +5,8 @@ This page describes the example data distributed with SpeciesGeoCoder.
 
 ### [Plotting results](https://github.com/mtop/speciesgeocoder/wiki/Plotting-results)
 
-### [Stochastic mapping](https://github.com/mtop/speciesgeocoder/wiki/Stochastic-Mapping)
-How to run a stochastic mapping analysis using SpeciesGeoCoder.
+### [Reconstruct migrations through time](https://github.com/mtop/speciesgeocoder/wiki/Stochastic-Mapping)
+How to reconstruct and plot migrations through time using SpeciesGeoCoder.
 
 ### [QGIS Tutorial](https://github.com/mtop/speciesgeocoder/wiki/QGIS-Tutorial)
 
