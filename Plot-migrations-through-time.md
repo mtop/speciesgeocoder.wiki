@@ -15,4 +15,4 @@ Huelsenbeck, J. P., R. Neilsen, and J. P. Bollback (2003) Stochastic mapping of 
 
 Revell, L.J. (2012) phytools: an R package for phylogenetic comparative biology (and other things). Methods in Ecology and Evolution, 3, 217-223.
 
-Silvestro, D. (2011) Diversification in time and space Methodological advancement and case studies from the Neotropical plant family Bromeliaceae. PhD thesis, 1-313, Goethe University, Frankfurt am Main, Germany.
+Silvestro, D. (2012) Diversification in time and space : Methodological advancement and case studies from the Neotropical plant family Bromeliaceae. PhD thesis, 1-313, Goethe University, Frankfurt am Main, Germany.
