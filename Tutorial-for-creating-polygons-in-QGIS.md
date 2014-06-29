@@ -63,15 +63,26 @@ Click on the layer name to select the layer you have just created. All editing s
 start by choosing the ![Toggle editor](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/toggle_editing.png) Toggle editing option (either on the toolbar or under the Layer menu). Select this option and note that the little pencil symbol will show up beside the name of the
 layer, indicating that the layer is now editable. Now, click on the ![Add feature](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/add_feature.png) Add Feature icon (or select
 Edit → ![Add feature](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/add_feature.png) Add Feature). When you do this, the cursor will look different (not an arrow head). Left-click on the map area to create the first point of your new feature. Keep on left-clicking for each additional point you wish to include in your polygon. When you have finished adding points (i.e., the polygon represents the desired operational area), right-click anywhere on the map area to confirm you have finished entering the geometry of that feature. The attribute window will appear. Input the name you want for your polygon (e.g.,"polygon1"),
-and click [OK]. Then, click on ￼ Save Layer Edits (either on the toolbar or under the Layer menu).
+and click [OK]. Then, click on ![save_layer_edits](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/save_layer_edits.png) Save Layer Edits (either on the toolbar or under the Layer menu).
 For this example, create three polygons in the same layer: one encompassing the points at the North, another polygon in the Southern area, and one polygon that does not encompass the species points/distribution, like this, for example:
-You can edit the shape of a polygon with the ￼ Node tool. First, click on the icon
+
+![map_view_4](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/map_view_4.png)
+
+You can edit the shape of a polygon with the ![node_tool](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/node_tool.png) Node tool. First, click on the ![toolbar_icon_1](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/toolbar_icon_1.png) icon
 on the toolbar, and select "Select Single Feature". Then, click on the polygon you want to reshape; the change of color of the polygon indicates this feature is now selected. Next, on the
-toolbar, click on the ￼ Node tool to make the vertices editable; then click on one of the vertices of your polygon (the vertices will become more evident). Move the vertices (one at a time) until you reach the desired shape. You can also add nodes by double-clicking the outline of the polygon. When you are done editing, unselect the Node Tool, and save your changes.
+toolbar, click on the ![node_tool](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/node_tool.png) Node tool to make the vertices editable; then click on one of the vertices of your polygon (the vertices will become more evident). Move the vertices (one at a time) until you reach the desired shape. You can also add nodes by double-clicking the outline of the polygon. When you are done editing, unselect the Node Tool, and save your changes.
 Along with all the example files, we are also providing some pre-made polygons (polygons_shapefiles folder) that represent operational areas for our example, so you can see how to draw your polygons when working with your own data set. For uploading these shape files, repeat the instructions described under Step 6.
+
+![map_view_5](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/map_view_5.png)
 ￼￼
 ## ￼9. Extract information from your polygons
-Make the layer with your polygons active by clicking on it in the layers list. Use the tool to select the features on the source layer. For this example, choose Select features by
+Make the layer with your polygons active by clicking on it in the layers list. Use the ![toolbar_icon_2](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/toolbar_icon_2.png) tool to select the features on the source layer. For this example, choose Select features by
 rectangle. Click on the map and draw a rectangle, for selecting all your polygons at once. When the polygons are selected, they will become yellow.
-Choose Edit ! ￼ Copy Features from the Edit menu (also <control + C> in Windows/Linux or <command + C> in Mac computers). Then, paste it on a blank text document. Save the file as "Unix line breaks".
+
+![map_view_6](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/map_view_6.png)
+
+Choose Edit → ![edit](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/edit.png) Copy Features from the Edit menu (also <control + C> in Windows/Linux or <command + C> in Mac computers). Then, paste it on a blank text document. Save the file as "Unix line breaks". The text should look like this:
+
+![polygon_file](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/polygon_file.png)
+
 This file is now ready for use in SpeciesGeoCoder.
