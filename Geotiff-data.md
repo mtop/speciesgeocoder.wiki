@@ -1,0 +1,1 @@
+Elevation data as geotiff files to use with SpeciesGeoCoder can be downloaded from e.g. http://earthexplorer.usgs.gov/. Before you can access the data you have to created an account at https://earthexplorer.usgs.gov/register/
