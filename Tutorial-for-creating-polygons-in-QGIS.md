@@ -25,13 +25,13 @@ When QGIS starts, you are presented with the GUI as shown below. The numbers 1 t
 1. Status Bar: The status bar shows you your current position in map coordinates as the mouse pointer is moved across the map view.
 
 ## 4. Starting a new project
-Go to menu Project -> ![save](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/save_button.png) Save or Project -> ![save as](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/save_as_button.png) Save As (the same options are available in the toolbar). Then, choose the name for your project (e.g., my_project) and the location to save it.
+Go to menu Project → ![save](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/save_button.png) Save or Project → ![save as](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/save_as_button.png) Save As (the same options are available in the toolbar). Then, choose the name for your project (e.g., my_project) and the location to save it.
 
 ## 5. Loading raster data
 Raster data in GIS are matrices of discrete cells that represent features on, above or below the earth’s surface. Each cell in the raster grid is the same size, and cells are usually rectangular (in QGIS they will always be rectangular). Typical raster datasets include remote sensing data such as aerial photography or satellite imagery and modeled data such as an elevation matrix.
 
 Raster layers are loaded either by clicking on the ![add raster layer](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/add_raster_layer.png)￼ Add Raster Layer icon on the toolbar
-or by selecting the Layer -> ![add raster layer](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/add_raster_layer.png) Add Raster Layer menu option. The file that we need now is color_etopo1_ice_low.tif. Browse to the folder where you saved the file, and click the button [Open]. You might be asked to select the correct projection for this layer; in this case, select WGS 84, and click [OK]. Now, on the Map view area, you should see a topographical world map, like this:
+or by selecting the Layer → ![add raster layer](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/add_raster_layer.png) Add Raster Layer menu option. The file that we need now is color_etopo1_ice_low.tif. Browse to the folder where you saved the file, and click the button [Open]. You might be asked to select the correct projection for this layer; in this case, select WGS 84, and click [OK]. Now, on the Map view area, you should see a topographical world map, like this:
 
 ![map_view_1](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/map_view_1.png)
 
@@ -42,7 +42,7 @@ On the layers list, uncheck the box and this will make the layer invisible (this
 Shapefiles describe vector features. Vector data provide a way to represent real world features within the GIS environment. A vector feature has its shape represented using geometry. The geometry is made up of one or more interconnected vertices. A vertex describes a position in space using an X, Y axis.
 
 To load a shapefile, click on the ![add vector layer](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/add_vector_layer.png) Add Vector Layer toolbar button or, on the menu,
-select the option Layer -> ![add vector layer](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/add_vector_layer.png) Add Vector Layer. This will bring up a new window. From the available options check File. Click on button **[Browse]** to navigate the file system and select the shapefile. The file that we need now is world_adm0.shp that is inside the folder world_adm0. You can also select the Encoding type for the shapefile if desired. For now, choose "System". Then, click the button **[Open]**. You might be asked to select the correct projection for this layer; in this case, select WGS 84, and click **[OK]**.
+select the option Layer → ![add vector layer](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/add_vector_layer.png) Add Vector Layer. This will bring up a new window. From the available options check File. Click on button **[Browse]** to navigate the file system and select the shapefile. The file that we need now is world_adm0.shp that is inside the folder world_adm0. You can also select the Encoding type for the shapefile if desired. For now, choose "System". Then, click the button **[Open]**. You might be asked to select the correct projection for this layer; in this case, select WGS 84, and click **[OK]**.
 
 A random color is assigned to every layer you add. To change the style of a layer (for instance, to make it more transparent), open the Layer Properties dialog by double clicking on the layer name or by right-clicking on the name in the legend and choosing Properties from the popup menu. Under Style you can change colors and patterns. In the area Symbol layers click on Simple fill; on the right, pick up a new color for Border (choose a color that is easy to distinguish from the raster background, e.g., black) and change the Fill style to No brush. To end editing colors and styles in this layer, click the button [OK]. When you are done, your map should look like this:
 
@@ -50,7 +50,7 @@ A random color is assigned to every layer you add. To change the style of a laye
 ￼
 Now that you have two layers, note that a layer can be selected and dragged up or down in the legend to change the z-ordering. Z-ordering means that layers listed nearer the top of the legend are drawn over layers listed lower down in the legend.
 
-It is now time to save your project. Go to menu Project -> ![save](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/save_button.png) Save or find the same options on the toolbar. From now on, save your project from time to time.
+It is now time to save your project. Go to menu Project → ![save](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/save_button.png) Save or find the same options on the toolbar. From now on, save your project from time to time.
 
 ## 7. Loading the .csv file containing your species distribution data
 We consider that using the species distribution data aids drawing the polygons that represent the user-defined operational areas used for biogeographical analyses; therefore, we will explain how to upload this kind of data below. However, you may prefer to make your polygons without using the species distribution data; if this is the case, go direct to **Step 8**.
