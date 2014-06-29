@@ -9,11 +9,10 @@ This page lists repositories providing geotiff data that has been tested with Sp
 ### [Plotting results](https://github.com/mtop/speciesgeocoder/wiki/Plotting-results)
 
 ### [Reconstruct migrations through time](https://github.com/mtop/speciesgeocoder/wiki/Stochastic-Mapping)
-How to reconstruct and plot migrations through time using SpeciesGeoCoder.
+How to reconstruct and plot migrations through time using SpeciesGeoCoder. UNDER CONSTRUCTION
 
 ### [QGIS Tutorial](https://github.com/mtop/speciesgeocoder/wiki/QGIS-Tutorial)
-
-### [Input formats](https://github.com/mtop/speciesgeocoder/wiki/Input-formats)
-This page describes the different input formats accepted/required by SpeciesGeoCoder.
+UNDER CONSTRUCTION
 
 ### [Installing on Windows](https://github.com/mtop/speciesgeocoder/wiki/Installing-on-Windows)
+UNDER CONSTRUCTION
