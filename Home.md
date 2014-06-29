@@ -3,6 +3,9 @@
 ### [Example data](https://github.com/mtop/speciesgeocoder/wiki/Example-data)
 This page describes the example data distributed with SpeciesGeoCoder.
 
+### Where to download Geotiff data
+This page lists repositories providing geotiff data that has been tested with SpeciesGeoCoder.
+
 ### [Plotting results](https://github.com/mtop/speciesgeocoder/wiki/Plotting-results)
 
 ### [Reconstruct migrations through time](https://github.com/mtop/speciesgeocoder/wiki/Stochastic-Mapping)
