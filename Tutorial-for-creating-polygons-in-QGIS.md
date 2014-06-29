@@ -81,5 +81,8 @@ rectangle. Click on the map and draw a rectangle, for selecting all your polygon
 
 ![map_view_6](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/map_view_6.png)
 
-Choose Edit ! ￼ Copy Features from the Edit menu (also <control + C> in Windows/Linux or <command + C> in Mac computers). Then, paste it on a blank text document. Save the file as "Unix line breaks".
+Choose Edit → ![edit](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/edit.png) Copy Features from the Edit menu (also <control + C> in Windows/Linux or <command + C> in Mac computers). Then, paste it on a blank text document. Save the file as "Unix line breaks". The text should look like this:
+
+![polygon_file](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/polygon_file.png)
+
 This file is now ready for use in SpeciesGeoCoder.
