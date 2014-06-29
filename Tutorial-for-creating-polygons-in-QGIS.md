@@ -6,13 +6,16 @@ QGIS is an open-access software that is available for all platforms used to crea
 When you are working on your project, QGIS will create links to your layers; these links will be lost if you move files from their original place, or rename these files. So, before starting, organize your workspace. We suggest you create a folder (e.g., "Tutorial_QGIS") with all the files you are going to upload. It would also be good to save all layers you create within your project in this same folder (e.g., make one folder named "my_layers"). For now, create a folder with the example files we provided. The source of the files color_etopo1_ice_low.tif and world_adm0 is http://freegisdata.rtwilson.com/; the other files were specifically created for this tutorial, and for using with SpeciesGeoCoder.
 
 ## 2. Starting QGIS
-• ￼ Start QGIS by typing: “QGIS” at a command prompt, or if using precompiled binary, using the Applications menu.
-• ￼ Start QGIS using the Start menu or desktop shortcut, or double click on a QGIS project file.
-• ￼ Double click the icon in your Applications folder.
+* ![Tux](https://raw.githubusercontent.com/mtop/speciesgeocoder/master/doc/images/tux.png) Start QGIS by typing: “QGIS” at a command prompt, or if using precompiled binary, using the Applications menu.
+* ![Windows_logo](https://raw.githubusercontent.com/mtop/speciesgeocoder/master/doc/images/Windows.png) Start QGIS using the Start menu or desktop shortcut, or double click on a QGIS project file.
+* ![OSX_logo](https://raw.githubusercontent.com/mtop/speciesgeocoder/master/doc/images/osx.png) Double click the icon in your Applications folder.
+
 If you already have one project that you are working on, go straight to Step 8 to draw the polygons.
 
 ## 3. GUI
 When QGIS starts, you are presented with the GUI as shown below. The numbers 1 through 5 in yellow circles refer to the five major areas of the interface as described below:
+
+![QGIS_GUI](https://raw.githubusercontent.com/mtop/speciesgeocoder/master/doc/images/GUI.png)
 
 1. Menu bar: provides access to various QGIS features.
 1. Toolbar: provides access to most of the same functions as the menus.
