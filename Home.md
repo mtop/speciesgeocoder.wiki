@@ -4,7 +4,6 @@
 This page describes the example data distributed with SpeciesGeoCoder.
 
 ### [Tutorial for creating polygons in QGIS](https://github.com/mtop/speciesgeocoder/wiki/Tutorial-for-creating-polygons-in-QGIS)
-UNDER CONSTRUCTION
 
 ### [Where to download Geotiff data](https://github.com/mtop/speciesgeocoder/wiki/Geotiff-data)
 This page lists repositories providing geotiff data that has been tested with SpeciesGeoCoder.
