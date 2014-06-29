@@ -1,4 +1,4 @@
-This page describes the example data distributed with SpeciesGeoCoder.
+### This page describes the example data distributed with SpeciesGeoCoder.
 
 **polygons.txt**
 The polygons are stored in the following format:
