@@ -24,12 +24,12 @@ When QGIS starts, you are presented with the GUI as shown below. The numbers 1 t
 1. Status Bar: The status bar shows you your current position in map coordinates as the mouse pointer is moved across the map view.
 
 ## 4. Starting a new project
-Go to menu Project ! ￼ Save or Project ! ￼ Save As (the same options are available in the toolbar). Then, choose the name for your project (e.g., my_project) and the location to save it.
+Go to menu Project -> ![save](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/save_button.png) Save or Project -> ![save as](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/save_as_button.png) Save As (the same options are available in the toolbar). Then, choose the name for your project (e.g., my_project) and the location to save it.
 
 ## 5. Loading raster data
 Raster data in GIS are matrices of discrete cells that represent features on, above or below the earth’s surface. Each cell in the raster grid is the same size, and cells are usually rectangular (in QGIS they will always be rectangular). Typical raster datasets include remote sensing data such as aerial photography or satellite imagery and modeled data such as an elevation matrix.
-Raster layers are loaded either by clicking on the ￼ Add Raster Layer icon on the toolbar
-or by selecting the Layer ! ￼ Add Raster Layer menu option. The file that we need now is color_etopo1_ice_low.tif. Browse to the folder where you saved the file, and click the button [Open]. You might be asked to select the correct projection for this layer; in this case, select WGS 84, and click [OK]. Now, on the Map view area, you should see a topographical world map, like this:
+Raster layers are loaded either by clicking on the ![add raster layer](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/add_raster_layer.png)￼ Add Raster Layer icon on the toolbar
+or by selecting the Layer -> ![add raster layer](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/add_raster_layer.png) Add Raster Layer menu option. The file that we need now is color_etopo1_ice_low.tif. Browse to the folder where you saved the file, and click the button [Open]. You might be asked to select the correct projection for this layer; in this case, select WGS 84, and click [OK]. Now, on the Map view area, you should see a topographical world map, like this:
 On the toolbar, select the function ￼ Pan Map; this function is used to move the map around. Also, use ￼ or ￼ to Zoom In or Zoom Out.
 On the layers list, uncheck the box and this will make the layer invisible (this is useful when you are working with multiple layers). Now, check the box to make it visible again.
 
