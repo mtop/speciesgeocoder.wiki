@@ -4,7 +4,7 @@ This file contains one barchart for each input polygon showing the total number 
 ### Barchart_per_species.pdf
 This file contains one barchart per species, showing the relative number of occurrences in each input polygon.
 ### Heatplot_coexistence.pdf
-This file contains a heat plot showing the co-existence pattern of all species in the analysis. This output is turned of by default. To turn it on, use  "coex = T" as argument of the SpeciesGeoCoder() function.
+This file contains a heat plot showing the co-existence pattern of all species in the analysis.
 ### Map_samples_overview.pdf
 This file contains  an overview map showing all input points and polygons.
 ### Map_samples_per_polygon.pdf
@@ -13,8 +13,6 @@ This file contains one map for each input polygon, showing all occurrence points
 This file contains one map  for each input species showing all polygons and all occurrence points of this species. Point samples classified to any polygon are shown in blue, unclassified samples are shown in red.
 ### Number_of_species_per_polygon.pdf
 This file contains a barchart indicating the number of species per polygon.
-### Species_classification.nex
-This is a nexus file containing the area coding for each species (1 = occurrence, 0 = absence) for biogeographic analysis in combination with phylogenetic data.
 ### Sample_classification_to_polygon.txt
 This is a summary table showing the classification for each sample point.
 ###Species_occurrence_per_polygon.txt
