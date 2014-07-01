@@ -11,7 +11,7 @@ A list of repositories providing geotiff data that has been tested with SpeciesG
 ### [Plotting results](https://github.com/mtop/speciesgeocoder/wiki/Plotting-results)
 UNDER CONSTRUCTION
 
-### [Reconstruct migrations through time](https://github.com/mtop/speciesgeocoder/wiki/Stochastic-Mapping)
+### [Reconstruct migrations through time](https://github.com/mtop/speciesgeocoder/wiki/Plot-migrations-through-time)
 How to reconstruct and plot migrations through time using SpeciesGeoCoder. UNDER CONSTRUCTION
 
 ### [Installing on Windows](https://github.com/mtop/speciesgeocoder/wiki/Installing-on-Windows)
