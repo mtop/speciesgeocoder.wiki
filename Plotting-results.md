@@ -1,6 +1,7 @@
 If the plotting flag is switched on, a set of output graphics and tables will be produced and saved in the working directory:
 ### Barchart_per_polygon.pdf
 This file contains one barchart for each input polygon showing the total number of occurrences for each species in this polygon.
+![](https://github.com/mtop/speciesgeocoder/blob/master/doc/wiki_example_pictures/barchart_per_polygon.pdf)
 ### Barchart_per_species.pdf
 This file contains one barchart per species, showing the relative number of occurrences in each input polygon.
 ### Heatplot_coexistence.pdf
