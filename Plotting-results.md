@@ -6,11 +6,11 @@ This is a multi-page file containing one bar chart for each input polygon per pa
 This is a multi-page file containing one barchart per species per page, showing the relative number of occurrences in each input polygon. The title indicates the species, the x-axis shows all input polygons and the y-axis shows the percent of the species' occurrences per polygon.
 !["barchart per species" speciesgeocoder output plot](https://github.com/mtop/speciesgeocoder/blob/master/doc/wiki_example_pictures/barchart_per_species.png)
 ### Heatplot_coexistence.pdf
-This file contains a heat plot showing the co-existence pattern of all species in the analysis. The plot indicates wich percentage of the species in each row co-occur with at least one individual of the species in the respective column.
+This file contains a heat plot showing the co-existence pattern of all species in the analysis. The plot indicates which percentage of the species in each row co-occur with at least one individual of the species in the respective column.
 ![heatplot species coexistence speciesgeocoder plot output](https://github.com/mtop/speciesgeocoder/blob/master/doc/wiki_example_pictures/heatplot_coexistence.png)
 ### Map_samples_overview.pdf
 This file contains two graphs. The first is an overview map of all samples and all polygons used for the speciesgeocoder run (see figure below). The second is a map of all samples that did not fall in any of the input polygons (indicated in red).
-!["map sample overvoew" speciesgeocoder plot output](https://github.com/mtop/speciesgeocoder/blob/master/doc/wiki_example_pictures/map_samples_overview.png)
+!["map sample overview" speciesgeocoder plot output](https://github.com/mtop/speciesgeocoder/blob/master/doc/wiki_example_pictures/map_samples_overview.png)
 ### Map_samples_per_polygon.pdf
 This is a multi-page file containing on map for each input-polygon. All sample points falling in the respective polygon are shown, color-coded per species. The title indicates the polygon.
 ![speciesgeocoder output samples per polygon](https://github.com/mtop/speciesgeocoder/blob/master/doc/wiki_example_pictures/map_samples_per_polygon.png)
