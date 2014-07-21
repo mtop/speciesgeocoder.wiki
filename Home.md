@@ -9,7 +9,7 @@ This page describes the example data distributed with SpeciesGeoCoder.
 A list of repositories providing geotiff data that has been tested with SpeciesGeoCoder.
 
 ### [Plotting results](https://github.com/mtop/speciesgeocoder/wiki/Plotting-results)
-UNDER CONSTRUCTION
+A short description and examples of the output graphs and maps produced by speciesgeocoder when the -plot flag is activated.
 
 ### [Reconstruct migrations through time](https://github.com/mtop/speciesgeocoder/wiki/Plot-migrations-through-time)
 How to reconstruct and plot migrations through time using SpeciesGeoCoder. UNDER CONSTRUCTION
