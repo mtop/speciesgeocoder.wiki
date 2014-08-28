@@ -1,4 +1,4 @@
-![SPG_logo](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/SpeciesGeoCoder_logo_400px.png)
+![SPG_logo](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/SpeciesGeoCoder_logo_300px.png)
 
 ## Welcome to the speciesgeocoder wiki!
 
