@@ -1,4 +1,4 @@
-![SPG_logo](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/SpeciesGeoCoder_logo_300px.png)
+![SPG_logo](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/SpeciesGeoCoder_logo_400px.png)
 
 ### [Example data](https://github.com/mtop/speciesgeocoder/wiki/Example-data)
 This page describes the example data distributed with SpeciesGeoCoder.
