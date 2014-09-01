@@ -6,9 +6,6 @@ QGIS is an open-access software that is available for all platforms used to crea
 ## 1. Before starting
 When you are working on your project, QGIS will create links to your layers; these links will be lost if you move files from their original place, or rename these files. So, before starting, organize your workspace. We suggest you create a folder (e.g., "Tutorial_QGIS") with all the files you are going to upload. It would also be good to save all layers you create within your project in this same folder (e.g., make one folder named "my_layers"). For now, create a folder within the directory **example_data** provides with SpeciesGeoCoder, and then download the files [TM_WORLD_BORDERS-0.3.zip](http://thematicmapping.org/downloads/TM_WORLD_BORDERS-0.3.zip) and [NE1_LR_LC_SR_W_DR.zip](http://www.naturalearthdata.com/http//www.naturalearthdata.com/download/10m/raster/NE1_LR_LC_SR_W_DR.zip). The other files in this directory were specifically created for this tutorial, and for using with SpeciesGeoCoder.
 
-
-The source of the files color_etopo1_ice_low.tif and world_adm0 is [http://freegisdata.rtwilson.com/](http://freegisdata.rtwilson.com/); the other files were specifically created for this tutorial, and for using with SpeciesGeoCoder.
-
 ## 2. Starting QGIS
 * ![Tux](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/tux.png) Start QGIS by typing: “QGIS” at a command prompt, or if using precompiled binary, using the Applications menu.
 * ![Windows_logo](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/Windows.png) Start QGIS using the Start menu or desktop shortcut, or double click on a QGIS project file.
