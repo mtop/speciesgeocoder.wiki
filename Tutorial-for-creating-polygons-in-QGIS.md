@@ -16,7 +16,7 @@ If you already have one project that you are working on, go straight to **Step 8
 ## 3. GUI
 When QGIS starts, you are presented with the GUI as shown below. The numbers 1 through 5 in yellow circles refer to the five major areas of the interface as described below:
 
-![QGIS_GUI](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/GUI.png)
+![QGIS_GUI](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/1.initial_screen.png)
 
 1. Menu bar: provides access to various QGIS features.
 1. Toolbar: provides access to most of the same functions as the menus.
@@ -33,7 +33,7 @@ Raster data in GIS are matrices of discrete cells that represent features on, ab
 Raster layers are loaded either by clicking on the ![add raster layer](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/add_raster_layer.png)￼ Add Raster Layer icon on the toolbar
 or by selecting the Layer → ![add raster layer](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/add_raster_layer.png) Add Raster Layer menu option. The file that we need now is NE1_LR_LC_SR_W_DR.tif. Browse to the folder where you saved the file, and click the button [Open]. You might be asked to select the correct projection for this layer; in this case, select WGS 84, and click [OK]. Now, on the Map view area, you should see a topographical world map, like this:
 
-![map_view_1](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/map_view_1.png)
+![map_view_1](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/2.topo_map.png)
 
 On the toolbar, select the function ![pan map](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/pan_map.png) Pan Map; this function is used to move the map around. Also, use ![zoom in](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/zoom_in.png) or ![zoom out](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/zoom_out.png) to Zoom In or Zoom Out.
 On the layers list, uncheck the box and this will make the layer invisible (this is useful when you are working with multiple layers). Now, check the box to make it visible again.
@@ -46,7 +46,7 @@ select the option Layer → ![add vector layer](https://raw.githubusercontent.co
 
 A random color is assigned to every layer you add. To change the style of a layer (for instance, to make it more transparent), open the Layer Properties dialog by double clicking on the layer name or by right-clicking on the name in the legend and choosing Properties from the popup menu. Under Style you can change colors and patterns. In the area Symbol layers click on Simple fill; on the right, pick up a new color for Border (choose a color that is easy to distinguish from the raster background, e.g., black) and change the Fill style to No brush. To end editing colors and styles in this layer, click the button [OK]. When you are done, your map should look like this:
 
-![map_view_2](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/map_view_2.png)
+![map_view_2](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/3.borders.png)
 ￼
 Now that you have two layers, note that a layer can be selected and dragged up or down in the legend to change the z-ordering. Z-ordering means that layers listed nearer the top of the legend are drawn over layers listed lower down in the legend.
 
@@ -61,7 +61,7 @@ Assign the "X field" (Longitude) and the "Y field" (Latitude), and then click **
 
 On the Layers list, click on the layer you have just created, and then choose Layer → Save as (or right click on the name of the layer). Click [Browse] to select the place where you want to save the file, then type a name (e.g., "localities"). Then click **[OK]**.
 
-![map view 3](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/map_view_3.png)
+![map view 3](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/4.localities.png)
 
 
 ## ￼8. Drawing your own polygons
@@ -76,23 +76,23 @@ and click **[OK]**. Then, click on ![save_layer_edits](https://raw.githubusercon
 
 For this example, create three polygons in the same layer: one encompassing the points at the North, another polygon in the Southern area, and one polygon that does not encompass the species points/distribution, like this, for example:
 
-![map_view_4](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/map_view_4.png)
+![map_view_4](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/5.my_polygons.png)
 
 You can edit the shape of a polygon with the ![node_tool](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/node_tool.png) Node tool. First, click on the ![toolbar_icon_1](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/toolbar_icon_1.png) icon
 on the toolbar, and select "Select Single Feature". Then, click on the polygon you want to reshape; the change of color of the polygon indicates this feature is now selected. Next, on the
 toolbar, click on the ![node_tool](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/node_tool.png) Node tool to make the vertices editable; then click on one of the vertices of your polygon (the vertices will become more evident). Move the vertices (one at a time) until you reach the desired shape. You can also add nodes by double-clicking the outline of the polygon. When you are done editing, unselect the Node Tool, and save your changes.
 Along with all the example files, we are also providing some pre-made polygons (polygons_shapefiles folder) that represent operational areas for our example, so you can see how to draw your polygons when working with your own data set. For uploading these shape files, repeat the instructions described under **Step 6**.
 
-![map_view_5](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/map_view_5.png)
+![map_view_5](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/6.Ivesia_polygons.png)
 ￼￼
 ## ￼9. Extract information from your polygons
 Make the layer with your polygons active by clicking on it in the layers list. Use the ![toolbar_icon_2](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/toolbar_icon_2.png) tool to select the features on the source layer. For this example, choose Select features by
 rectangle. Click on the map and draw a rectangle, for selecting all your polygons at once. When the polygons are selected, they will become yellow.
 
-![map_view_6](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/map_view_6.png)
+![map_view_6](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/7.selected_polygons.png)
 
 Choose Edit → ![edit](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/edit.png) Copy Features from the Edit menu (also <control + C> in Windows/Linux or <command + C> in Mac computers). Then, paste it on a blank text document. Save the file as "Unix line breaks". The text should look like this:
 
-![polygon_file](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/polygon_file.png)
+![polygon_file](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/8.Copy_features.png)
 
 This file is now ready for use in SpeciesGeoCoder.
