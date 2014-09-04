@@ -30,7 +30,7 @@ Go to menu Project → ![save](https://raw.githubusercontent.com/wiki/mtop/speci
 ## 5. Loading raster data
 Raster data in GIS are matrices of discrete cells that represent features on, above or below the earth’s surface. Each cell in the raster grid is the same size, and cells are usually rectangular (in QGIS they will always be rectangular). Typical raster datasets include remote sensing data such as aerial photography or satellite imagery and modeled data such as an elevation matrix.
 
-Raster layers are loaded either by clicking on the ![add raster layer](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/add_raster_layer.png)￼ Add Raster Layer icon on the toolbar
+Raster layers are loaded either by clicking on the ![add raster layer](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/add_raster_layer.png) Add Raster Layer icon on the toolbar
 or by selecting the Layer → ![add raster layer](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/add_raster_layer.png) Add Raster Layer menu option. The file that we need now is NE1_LR_LC_SR_W_DR.tif. Browse to the folder where you saved the file, and click the button [Open]. You might be asked to select the correct projection for this layer; in this case, select WGS 84, and click [OK]. Now, on the Map view area, you should see a topographical world map, like this:
 
 ![map_view_1](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/2.topo_map.png)
@@ -47,7 +47,7 @@ select the option Layer → ![add vector layer](https://raw.githubusercontent.co
 A random color is assigned to every layer you add. To change the style of a layer (for instance, to make it more transparent), open the Layer Properties dialog by double clicking on the layer name or by right-clicking on the name in the legend and choosing Properties from the popup menu. Under Style you can change colors and patterns. In the area Symbol layers click on Simple fill; on the right, pick up a new color for Border (choose a color that is easy to distinguish from the raster background, e.g., black) and change the Fill style to No brush. To end editing colors and styles in this layer, click the button [OK]. When you are done, your map should look like this:
 
 ![map_view_2](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/3.borders.png)
-￼
+
 Now that you have two layers, note that a layer can be selected and dragged up or down in the legend to change the z-ordering. Z-ordering means that layers listed nearer the top of the legend are drawn over layers listed lower down in the legend.
 
 It is now time to save your project. Go to menu Project → ![save](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/save_button.png) Save or find the same options on the toolbar. From now on, save your project from time to time.
@@ -64,7 +64,7 @@ On the Layers list, click on the layer you have just created, and then choose La
 ![map view 3](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/4.localities.png)
 
 
-## ￼8. Drawing your own polygons
+## 8. Drawing your own polygons
 First, zoom in to the area where your points are (or the area of interest, if you are not
 using your species distribution data). Choose New → ![new_shapefile](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/new_shapefile.png) New Shapefile Layer from the Layer menu (or the same button on the toolbar). The New Vector Layer dialog will be displayed. Choose the type of layer "polygon". On the Attributes list, select "id", and click the button **[Remove attribute]**. Under New attribute, type a name (e.g., "my_polygons"), click on **[Add to attribute list]**, and then click **[OK]**. You will be prompted to the Save as dialog. Type the file name ("my_polygon") and click **[Save]**. You will be able to see the new layer in the Layers list.
 
@@ -84,8 +84,8 @@ toolbar, click on the ![node_tool](https://raw.githubusercontent.com/wiki/mtop/s
 Along with all the example files, we are also providing some pre-made polygons (polygons_shapefiles folder) that represent operational areas for our example, so you can see how to draw your polygons when working with your own data set. For uploading these shape files, repeat the instructions described under **Step 6**.
 
 ![map_view_5](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/6.Ivesia_polygons.png)
-￼￼
-## ￼9. Extract information from your polygons
+
+## 9. Extract information from your polygons
 Make the layer with your polygons active by clicking on it in the layers list. Use the ![toolbar_icon_2](https://raw.githubusercontent.com/wiki/mtop/speciesgeocoder/images/QGIS_tutorial/toolbar_icon_2.png) tool to select the features on the source layer. For this example, choose Select features by
 rectangle. Click on the map and draw a rectangle, for selecting all your polygons at once. When the polygons are selected, they will become yellow.
 
