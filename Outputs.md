@@ -1,4 +1,5 @@
 ###Describing SpeciesGeoCoder primary and optional outputs including:
+
 ⋅⋅*species area coding (primary)
 
 ⋅⋅*result plots (optional)
