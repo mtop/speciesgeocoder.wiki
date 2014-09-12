@@ -4,9 +4,7 @@
 This page describes the example data distributed with SpeciesGeoCoder.
 
 ### [Tutorials](https://github.com/mtop/speciesgeocoder/wiki/Tutorials)
-
-### [Where to download Geotiff data](https://github.com/mtop/speciesgeocoder/wiki/Geotiff-data)
-A list of repositories providing geotiff data that has been tested with SpeciesGeoCoder.
+This page contains general tutorials for running the program and generating input polygons.
 
 ### [Plotting results](https://github.com/mtop/speciesgeocoder/wiki/Plotting-results)
 A short description and examples of the output graphs and maps produced by speciesgeocoder when the -plot flag is activated.
