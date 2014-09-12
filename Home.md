@@ -10,7 +10,8 @@ This page describes the example data distributed with SpeciesGeoCoder.
 This page contains general tutorials for running the program and generating input polygons.
 
 ### [Outputs](https://github.com/mtop/speciesgeocoder/wiki/Outputs)
-Describing SpeciesGeoCoder primary and optional outputs including:* species area coding (primary)
+Describing SpeciesGeoCoder primary and optional outputs including:
+* species area coding (primary)
 * result plots (optional)
 * species migrations trough time (optional)
 
