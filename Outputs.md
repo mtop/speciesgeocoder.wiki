@@ -1,7 +1,4 @@
-####Describing SpeciesGeoCoder primary and optional outputs including:
-* species area coding (primary)
-* result plots (optional)
-* species migrations trough time (optional)
+####SpeciesGeoCoder primary and optional outputs:
 
 ***
 ### [Plotting results](https://github.com/mtop/speciesgeocoder/wiki/Plotting-results)
