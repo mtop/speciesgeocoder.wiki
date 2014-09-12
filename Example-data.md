@@ -14,6 +14,7 @@ The polygons are stored in the following format:
 
 In this example, only locality records sampled at an elevation > 1000 m. will be coded as present in this polygon. Elevation data from the analysed area has to be provided to SpeciesGeoCoder as geotiff files using the option "--tif". Elevation limits will not be regarded if the "--tif" option is not used.
 
+** A tutorial on how to prepare input polygons using QGIS can be found [here](https://github.com/mtop/speciesgeocoder/wiki/Tutorial-for-creating-polygons-in-QGIS) **
 ***
 
 
