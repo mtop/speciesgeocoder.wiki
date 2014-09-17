@@ -2,7 +2,7 @@
 ***
 ### [Creating polygons in QGIS](https://github.com/mtop/speciesgeocoder/wiki/Tutorial-for-creating-polygons-in-QGIS)
 ***
-###[SpeciesGeoCoder graphical user interface]()
+###[SpeciesGeoCoder graphical user interface](https://github.com/mtop/speciesgeocoder/wiki/SpeciesGeoCoder-graphical-user-interface)
 ***
 ### [SpeciesGeoCoder command line version](https://github.com/mtop/speciesgeocoder/wiki/Tutorial-command-line-version)
 ***
