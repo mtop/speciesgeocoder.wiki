@@ -46,4 +46,4 @@ The stochastic mapping algorithm used by SpeciesGeoCoder requires a phylogenetic
 
 **30n120w_20101117_gmted_med300.tif**
 
- Elevation data in the form of geotif files can be downloaded from a number of repositories (see [this page](https://github.com/mtop/speciesgeocoder/wiki/Geotiff-data) for information on data from which repositories that has been tested with SpeciesGeoCoder).
+ Elevation data in the form of geotif files can be downloaded from a number of repositories **(see [this page](https://github.com/mtop/speciesgeocoder/wiki/Geotiff-data) for information on data from which repositories that has been tested with SpeciesGeoCoder)**.
