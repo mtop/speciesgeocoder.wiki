@@ -8,41 +8,26 @@ cd speciesgeocoder-x.x.x
 ./geocoder.py -l example_data/localities.csv -p example_data/polygons.txt -t example_data/*.tif
 ```
 
+# Dependencies
+* argparse (Module included in python v2.7. Available at https://pypi.python.org/pypi/argparse) 
+* osgeo (The GDAL library available at https://pypi.python.org/pypi/GDAL/)
+* R (only needed if you want to use the plot functions or do stochastic mapping. Available from http://www.r-project.org/)
+* R-packages: rgeos, maptools, maps, mapdata, raster, optparse, ape, geiger, phytools
 
-=================
-2.) Dependencies
-=================
-argparse (Module included in python v2.7. Available at https://pypi.python.org/pypi/argparse) 
-osgeo (The GDAL library available at https://pypi.python.org/pypi/GDAL/)
-R (only needed if you want to use the plot functions or do stochastic mapping. Available from http://www.r-project.org/)
-R-packages: rgeos, maptools, maps, mapdata, raster, optparse, ape, geiger, phytools
+# Installing on Mac OSX.
+Downloade the latest version from https://github.com/mtop/speciesgeocoder/releases
+* Unzip the file by clicking on it.
+* Open a terminal window and use the command "cd" to move into the directory "speciesgeocoder-x.x.x" (where "x.x.x" will indicate the version number of the latest release).
+* Copy and paste the following command into your terminal window to make sure everything works as expected:
 
+```bash
+./geocoder.py -l example_data/localities.csv -p example_data/polygons.txt -t example_data/*.tif
+```
 
-==============================
-3.) Installing SpeciesGeoCoder with a Graphical User Interface (GUI)
-==============================
-The recomended way of running SpeciesGeoCoder is from the commandline, as that version of the code contains the latest bug fixes and features. However, a GUI for SpeciesGeoCoder (available for Windows, Mac OSX and GNU/Linux) with the basic functions of the program is available at http://sourceforge.net/projects/speciesgeocodergui/
-
-
-==========================
-4.) Installing on Mac OSX.
-==========================
-
-a. Downloade the latest version from https://github.com/mtop/speciesgeocoder/releases
-b. Unzip the file by clicking on it.
-c. Open a terminal window and use the command "cd" to move into the directory "speciesgeocoder-x.x.x" (where "x.x.x" will indicate the version number of the latest release).
-d. Copy and paste the following command into your terminal window to make sure everything works as expected:
-
-	./geocoder.py -l example_data/localities.csv -p example_data/polygons.txt -t example_data/*.tif
-
-
-=========================
-5.) Installing on Windows
-=========================
-
-a. Download and install the Latest Python 2 Release from https://www.python.org/downloads/windows/
-b. Direct your browser to http://www.lfd.uci.edu/~gohlke/pythonlibs/ and then download and install GDAL for python 2.7
-c. Download and install R from http://cran.r-project.org/bin/windows/base/
+# Installing on Windows
+1. Download and install the Latest Python 2 Release from https://www.python.org/downloads/windows/
+2. Direct your browser to http://www.lfd.uci.edu/~gohlke/pythonlibs/ and then download and install GDAL for python 2.7
+3. Download and install R from http://cran.r-project.org/bin/windows/base/
 
    In addition, you'll also have to add the R executables to your PATH (in order for SpeciesGeoCoder to find it).
    I. 	Find the directory that the R program is installed in (e.g "C:\Program Files\R\R-3.1.1")
