@@ -1,25 +1,10 @@
-# This file describes the installation of SpeciesGeoCoder on Mac OSX, 
-# GNU/Linux and Windows systems.
+This file describes the installation of SpeciesGeoCoder on Mac OSX, GNU/Linux and Windows systems.
 
-===========================================
-# Content of this file
-1.) For the impatient 
-2.) Dependencies
-3.) Installing the GUI version
-4.) Installing on Mac OSX
-5.) Installing on Windows
-6.) Installing on GNU/Linux
-7.) Installing the development version
-8.) Example data
-===========================================
-
-=====================
-1.) For the impatient (if this doesn't work: try the other options!)
-=====================
+# For the impatient 
 Downloade the latest version from https://github.com/mtop/speciesgeocoder/releases
-unzip speciesgeocoder-x.x.x.zip
+`unzip speciesgeocoder-x.x.x.zip
 cd speciesgeocoder-x.x.x
-./geocoder.py -l example_data/localities.csv -p example_data/polygons.txt -t example_data/*.tif
+./geocoder.py -l example_data/localities.csv -p example_data/polygons.txt -t example_data/*.tif`
 
 
 =================
