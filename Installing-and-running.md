@@ -9,17 +9,21 @@ cd speciesgeocoder-x.x.x
 ```
 
 # Dependencies
-* argparse (Module included in python v2.7. Available at https://pypi.python.org/pypi/argparse) 
-* osgeo (The GDAL library available at https://pypi.python.org/pypi/GDAL/)
-* R (only needed if you want to use the plot functions or do stochastic mapping. Available from http://www.r-project.org/)
-* R-packages: rgeos, maptools, maps, mapdata, raster, optparse, ape, geiger, phytools
+The following package is required for SpeciesGeoCoder to run:
 
-# Installing on Mac OSX.
+* argparse (Module included in python v2.7. Available at https://pypi.python.org/pypi/argparse)
 
-Downloade the latest version from https://github.com/mtop/speciesgeocoder/releases
+The following packages are optional and will depend on which kind of analyses you will do:
+* osgeo (The GDAL library available at https://pypi.python.org/pypi/GDAL/). Required for altitudinal coding
+* R (Available from http://www.r-project.org/). Required if you want to use the plot functions or do stochastic mapping
+* R-packages: rgeos, maptools, maps, mapdata, raster, optparse, ape, geiger, phytools (R will prompt you for the missing packages)
 
-1. Unzip the file by clicking on it.
-2. Open a terminal window and use the command "cd" to move into the directory "speciesgeocoder-x.x.x" (where "x.x.x" will indicate the version number of the latest release).
+# Installing on Mac OSX
+
+Download the latest version from https://github.com/mtop/speciesgeocoder/releases
+
+1. Unzip the file by double-clicking on it.
+2. Open a terminal window and use the command "cd" to move into the directory "speciesgeocoder-x.x.x" (where "x.x.x" will indicate the version number of the latest release; tips: instead of writing the path, you can just 'drag' the folder to your terminal window)
 3. Copy and paste the following command into your terminal window to make sure everything works as expected:
 
 ```bash
@@ -51,7 +55,7 @@ Change permissions to the R "library" directory in the following way: (this is n
 
 # Installing on GNU/Linux
 
-Downloade the latest version from https://github.com/mtop/speciesgeocoder/releases
+Download the latest version from https://github.com/mtop/speciesgeocoder/releases
 
 ```bash
 unzip speciesgeocoder-x.x.x.zip
