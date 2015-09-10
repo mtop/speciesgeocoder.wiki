@@ -27,11 +27,12 @@ Downloade the latest version from https://github.com/mtop/speciesgeocoder/releas
 ```
 
 # Installing on Windows
+
 1. Download and install the Latest Python 2 Release from https://www.python.org/downloads/windows/
 2. Direct your browser to http://www.lfd.uci.edu/~gohlke/pythonlibs/ and then download and install GDAL for python 2.7
 3. Download and install R from http://cran.r-project.org/bin/windows/base/
 
-   In addition, you'll also have to add the R executables to your PATH (in order for SpeciesGeoCoder to find it).
+In addition, you'll also have to add the R executables to your PATH (in order for SpeciesGeoCoder to find it).
    I. 	Find the directory that the R program is installed in (e.g "C:\Program Files\R\R-3.1.1")
    II. 	From the desktop, right-click My Computer and click Properties.
    III.	In the System Properties window, click on the Advanced tab.
