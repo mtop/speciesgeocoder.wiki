@@ -16,9 +16,9 @@ cd speciesgeocoder-x.x.x
 
 # Installing on Mac OSX.
 Downloade the latest version from https://github.com/mtop/speciesgeocoder/releases
-* Unzip the file by clicking on it.
-* Open a terminal window and use the command "cd" to move into the directory "speciesgeocoder-x.x.x" (where "x.x.x" will indicate the version number of the latest release).
-* Copy and paste the following command into your terminal window to make sure everything works as expected:
+1. Unzip the file by clicking on it.
+2. Open a terminal window and use the command "cd" to move into the directory "speciesgeocoder-x.x.x" (where "x.x.x" will indicate the version number of the latest release).
+3. Copy and paste the following command into your terminal window to make sure everything works as expected:
 
 ```bash
 ./geocoder.py -l example_data/localities.csv -p example_data/polygons.txt -t example_data/*.tif
