@@ -8,7 +8,7 @@ SpeciesGeoCoder is a free software package for coding species occurrences into u
 ### Which versions are available?
 
 1. The one available here and written in Python 
-1. A web interface which allows the analysis of data online: https://portal.bils.se/tools/speciesgeocoder
+1. A web interface that allows the analysis of data online: https://portal.bils.se/tools/speciesgeocoder
 1. A similar package written solely in R: https://cran.rstudio.com/web/packages/speciesgeocodeR/
 
 ### More details
