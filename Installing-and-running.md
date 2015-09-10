@@ -5,7 +5,8 @@ Downloade the latest version from https://github.com/mtop/speciesgeocoder/releas
 ```bash
 unzip speciesgeocoder-x.x.x.zip
 cd speciesgeocoder-x.x.x
-./geocoder.py -l example_data/localities.csv -p example_data/polygons.txt -t example_data/*.tif```
+./geocoder.py -l example_data/localities.csv -p example_data/polygons.txt -t example_data/*.tif
+```
 
 
 =================
