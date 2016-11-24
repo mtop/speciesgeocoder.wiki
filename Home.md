@@ -5,6 +5,10 @@
 
 SpeciesGeoCoder is a free software package for coding species occurrences into user-defined units for e.g. biogeographic analyses. The background and goals of the package are described in the following pre-print: http://biorxiv.org/content/early/2014/09/17/009274
 
+### How to cite SpeciesGeoCoder?
+
+Töpel, M., *Zizka, A., Calió, M.F., Scharn, R., Silvestro, D., Antonelli, A. SpeciesGeoCoder: Fast categorization of species occurrences for analyses of biodiversity, biogeography, ecology and evolution. (2016) Systematic Biology,doi:10.1093/sysbio/syw064
+
 ### Which versions are available?
 
 1. The one available here and written in Python 
